@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """Saves one snapshot of Ghana Stock Exchange prices.
 
 Reads the free community feed (https://dev.kwayisi.org/apis/gse) and writes:
@@ -14,6 +14,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
 BASE = os.environ.get("GSE_BASE", "https://dev.kwayisi.org/apis/gse").rstrip("/")
@@ -23,12 +24,12 @@ LATEST = os.path.join(DATA_DIR, "latest.json")
 HISTORY_DIR = os.path.join(DATA_DIR, "history")
 
 
-def get_json(url, tries=3):
+def get_json(url, tries=3, timeout=30):
     last = None
     for attempt in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "goldstar-data/1.0"})
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
                 return json.loads(r.read().decode("utf-8"))
         except (urllib.error.URLError, TimeoutError, ValueError) as e:
             last = e
@@ -63,16 +64,26 @@ def main():
     previous = read_json(LATEST, {})
     prev_by_ticker = {s["ticker"]: s for s in previous.get("stocks", []) if "ticker" in s}
 
-    stocks = []
+    quotes = []
     for q in live:
         ticker = str(q.get("name", "")).strip()
-        if not ticker:
-            continue
-        old = prev_by_ticker.get(ticker, {})
+        if ticker:
+            quotes.append((ticker, q))
+
+    def fetch_profile(item):
+        ticker = item[0]
         try:
-            p = get_json(f"{BASE}/equities/{urllib.parse.quote(ticker)}", tries=2)
+            return get_json(f"{BASE}/equities/{urllib.parse.quote(ticker)}", tries=1, timeout=12)
         except RuntimeError:
-            p = None  # keep yesterday's company details if this one fails
+            return None  # keep yesterday's company details if this one fails
+
+    print(f"Fetching company details for {len(quotes)} stocks...", flush=True)
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        profiles = list(pool.map(fetch_profile, quotes))
+
+    stocks = []
+    for (ticker, q), p in zip(quotes, profiles):
+        old = prev_by_ticker.get(ticker, {})
         company = (p or {}).get("company") or {}
         stocks.append({
             "ticker": ticker,
