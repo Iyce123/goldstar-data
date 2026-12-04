@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T16:27:00Z",
- "tradingDate": "2026-12-03",
+ "updated": "2026-12-04T16:01:23Z",
+ "tradingDate": "2026-12-04",
  "stocks": [
   {
    "ticker": "AADS",
@@ -96,12 +96,12 @@
   {
    "ticker": "CAL",
    "price": 0.74,
-   "change": -0.006,
+   "change": -0.01,
    "volume": 491999,
    "name": "CalBank Plc",
    "sector": "Financials",
    "industry": "Banking",
-   "capital": 3174711591.0,
+   "capital": 3132382103.12,
    "eps": null,
    "dps": null,
    "shares": 4232948788.0
@@ -140,7 +140,7 @@
    "name": "Cocoa Processing Company Limited",
    "sector": "Consumer Goods",
    "industry": null,
-   "capital": 2934826813.44,
+   "capital": 3220157198.08,
    "eps": null,
    "dps": null,
    "shares": 2038074176.0
@@ -200,12 +200,12 @@
   {
    "ticker": "ETI",
    "price": 1.18,
-   "change": -0.045,
+   "change": -0.04,
    "volume": 160221,
    "name": "Ecobank Transnational Incorporated",
    "sector": "Financials",
    "industry": "Banking",
-   "capital": 29362659977.6,
+   "capital": 28399949814.4,
    "eps": null,
    "dps": null,
    "shares": 24067754080.0
@@ -231,7 +231,7 @@
    "name": "Fan Milk PLC",
    "sector": "Consumer Goods",
    "industry": "Food Production",
-   "capital": 1464211828.8,
+   "capital": 1394487456.0,
    "eps": null,
    "dps": null,
    "shares": 116207288.0
@@ -244,7 +244,7 @@
    "name": "GCB Bank Limited",
    "sector": "Financials",
    "industry": "Banking",
-   "capital": 10570850000.0,
+   "capital": 9579750000.0,
    "eps": null,
    "dps": null,
    "shares": 265000000.0
@@ -257,7 +257,7 @@
    "name": "Guinness Ghana Breweries Limited",
    "sector": "Consumer Goods",
    "industry": "Beverages",
-   "capital": 3278960855.82,
+   "capital": 3260505166.2,
    "eps": null,
    "dps": null,
    "shares": 307594827.0
@@ -303,8 +303,8 @@
   },
   {
    "ticker": "IIL",
-   "price": 0.48,
-   "change": 0.0,
+   "price": 0.49,
+   "change": 0.01,
    "volume": 41383,
    "name": "Intravenous Infusions Limited",
    "sector": "Health Care",
@@ -317,12 +317,12 @@
   {
    "ticker": "KASA",
    "price": 1.43,
-   "change": -0.069,
+   "change": -0.07,
    "volume": 217386,
    "name": "Kasapreko Plc",
    "sector": "Consumer Goods",
    "industry": "Beverages",
-   "capital": 6489333332.81,
+   "capital": 5910666666.19,
    "eps": null,
    "dps": null,
    "shares": 4133333333.0
@@ -356,12 +356,12 @@
   {
    "ticker": "MTNGH",
    "price": 6.54,
-   "change": 0.045,
+   "change": 0.04,
    "volume": 59388,
    "name": "Scancom Plc",
    "sector": "Telecommunications",
    "industry": "Mobile Telecommunications",
-   "capital": 86035137825.0,
+   "capital": 86564584827.0,
    "eps": null,
    "dps": null,
    "shares": 13236175050.0
@@ -421,7 +421,7 @@
   {
    "ticker": "SIC",
    "price": 4.13,
-   "change": 0.002,
+   "change": 0.0,
    "volume": 59748,
    "name": "SIC Insurance Company Limited",
    "sector": "Financials",
@@ -486,12 +486,12 @@
   {
    "ticker": "ZEN",
    "price": 8.33,
-   "change": -0.677,
+   "change": -0.68,
    "volume": 8745,
    "name": "ZEN Petroleum Holdings Plc",
    "sector": "Oil & Gas",
    "industry": "Integrated Oil & Gas",
-   "capital": 5766400000.0,
+   "capital": 5331200000.0,
    "eps": null,
    "dps": null,
    "shares": 640000000.0
