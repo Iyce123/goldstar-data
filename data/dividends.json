@@ -1,0 +1,26 @@
+{
+  "_howTo": "Add one entry per dividend announced in a GSE or company notice. The app only shows entries with verified set to true. Dates are YYYY-MM-DD. Set verified to true only after you have checked the numbers and dates against the company or GSE notice.",
+  "updated": "2026-12-10",
+  "dividends": [
+    {
+      "ticker": "MTNGH", "type": "final", "amount": 0.272,
+      "exDate": "2026-04-25", "recordDate": "2026-04-29", "payDate": "2026-05-23",
+      "verified": false, "source": "Check against the Scancom PLC dividend notice. Dates copied from a third-party calendar and may be wrong."
+    },
+    {
+      "ticker": "SCB", "type": "final", "amount": 2.6,
+      "exDate": "2026-05-09", "recordDate": "2026-05-13", "payDate": "2026-05-30",
+      "verified": false, "source": "Check against the Standard Chartered Bank Ghana notice on gse.com.gh. Dates copied from a third-party calendar and may be wrong."
+    },
+    {
+      "ticker": "GCB", "type": "final", "amount": 1.2,
+      "exDate": "2026-05-15", "recordDate": "2026-05-19", "payDate": "2026-06-06",
+      "verified": false, "source": "Check against the GCB Bank notice. Dates copied from a third-party calendar and may be wrong."
+    },
+    {
+      "ticker": "GOIL", "type": "final", "amount": 0.075,
+      "exDate": "2026-05-30", "recordDate": "2026-06-03", "payDate": "2026-06-25",
+      "verified": false, "source": "Check against the GOIL notice. Dates copied from a third-party calendar and may be wrong."
+    }
+  ]
+}
