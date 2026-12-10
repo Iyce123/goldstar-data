@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T16:03:17Z",
- "tradingDate": "2026-12-09",
+ "updated": "2026-12-10T00:27:27Z",
+ "tradingDate": "2026-12-10",
  "stocks": [
   {
    "ticker": "AADS",
@@ -134,26 +134,26 @@
   },
   {
    "ticker": "CPC",
-   "price": 1.9,
+   "price": 2.02,
    "change": 0.12,
    "volume": 76777,
    "name": "Cocoa Processing Company Limited",
    "sector": "Consumer Goods",
    "industry": null,
-   "capital": 3872340934.4,
+   "capital": 4116909835.52,
    "eps": null,
    "dps": null,
    "shares": 2038074176.0
   },
   {
    "ticker": "DASPHARMA",
-   "price": 0.75,
+   "price": 0.78,
    "change": -0.01,
    "volume": 36906,
    "name": "Dannex Ayrton Starwin Plc",
    "sector": "Health Care",
    "industry": "Pharmaceuticals & Biotechnology",
-   "capital": 66965059.42,
+   "capital": 66117400.44,
    "eps": null,
    "dps": null,
    "shares": 84765898.0
@@ -166,7 +166,7 @@
    "name": "Digicut Production and Advertising Limited",
    "sector": "Consumer Services",
    "industry": "Advertising",
-   "capital": 51122967.03,
+   "capital": 46367342.19,
    "eps": null,
    "dps": null,
    "shares": 118890621.0
@@ -199,13 +199,13 @@
   },
   {
    "ticker": "ETI",
-   "price": 1.12,
+   "price": 1.13,
    "change": -0.02,
    "volume": 130080,
    "name": "Ecobank Transnational Incorporated",
    "sector": "Financials",
    "industry": "Banking",
-   "capital": 27677917192.0,
+   "capital": 27196562110.4,
    "eps": null,
    "dps": null,
    "shares": 24067754080.0
@@ -309,20 +309,20 @@
    "name": "Intravenous Infusions Limited",
    "sector": "Health Care",
    "industry": null,
-   "capital": 183786439.83,
+   "capital": 198789414.51,
    "eps": null,
    "dps": null,
    "shares": 375074367.0
   },
   {
    "ticker": "KASA",
-   "price": 1.39,
+   "price": 1.38,
    "change": -0.01,
    "volume": 269148,
    "name": "Kasapreko Plc",
    "sector": "Consumer Goods",
    "industry": "Beverages",
-   "capital": 5745333332.87,
+   "capital": 5703999999.54,
    "eps": null,
    "dps": null,
    "shares": 4133333333.0
@@ -348,7 +348,7 @@
    "name": "Meridian-Marshall Holdings",
    "sector": "Consumer Services",
    "industry": null,
-   "capital": 18255991.54,
+   "capital": 21138516.52,
    "eps": null,
    "dps": null,
    "shares": 96084166.0
@@ -420,13 +420,13 @@
   },
   {
    "ticker": "SIC",
-   "price": 4.13,
+   "price": 4.04,
    "change": -0.09,
    "volume": 8294,
    "name": "SIC Insurance Company Limited",
    "sector": "Financials",
    "industry": "Insurance",
-   "capital": 808013850.0,
+   "capital": 790405800.0,
    "eps": null,
    "dps": null,
    "shares": 195645000.0
